@@ -19,8 +19,10 @@ cp -R ppt-video-production-pipeline/SKILL.md \\
 
 - [SKILL.md](SKILL.md)
 - [FFmpeg recipes](references/ffmpeg-recipes.md)
+- [Cinematic camera moves](references/cinematic-camera-moves.md)
 - [Asset naming and library](references/asset-naming-and-library.md)
 - [Glass-card generator](scripts/make_glass_card.py)
+- [Frame renderer](scripts/render_engine.py)
 
 ## 注意事項
 
